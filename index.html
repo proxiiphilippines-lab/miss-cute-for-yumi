@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100e17">
+    <meta name="description" content="A music video dedicated to Yumi B. Ledesma.">
+    <title>Miss Cute — for Yumi B. Ledesma</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: #100e17;
+        color: #fbf7f2;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 50% 43%, rgba(119, 68, 109, 0.19), transparent 49%),
+          #100e17;
+      }
+
+      .page {
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+      }
+
+      .topbar,
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: min(100% - 64px, 1180px);
+        margin-inline: auto;
+      }
+
+      .topbar {
+        min-height: 88px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .wordmark {
+        color: #fbf7f2;
+        font-size: 13px;
+        font-weight: 650;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+      }
+
+      .top-note,
+      .footer {
+        color: #aaa4b0;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      main {
+        display: grid;
+        flex: 1;
+        align-content: center;
+        justify-items: center;
+        padding: 68px 24px 76px;
+      }
+
+      .intro {
+        margin-bottom: 34px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 16px;
+        color: #e6a8c1;
+        font-size: 11px;
+        font-weight: 650;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before,
+      .eyebrow::after {
+        width: 20px;
+        height: 1px;
+        background: currentColor;
+        content: "";
+        opacity: 0.7;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(52px, 9vw, 92px);
+        font-weight: 400;
+        letter-spacing: -0.055em;
+        line-height: 0.98;
+      }
+
+      .dedication {
+        margin: 19px 0 0;
+        color: #bdb6c1;
+        font-size: 15px;
+        letter-spacing: 0.025em;
+      }
+
+      .dedication strong {
+        color: #fbf7f2;
+        font-weight: 500;
+      }
+
+      .video-shell {
+        width: min(100%, 560px);
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.19);
+        border-radius: 12px;
+        background: #050507;
+        box-shadow:
+          0 36px 100px rgba(0, 0, 0, 0.55),
+          0 0 60px rgba(203, 108, 157, 0.09);
+      }
+
+      video {
+        display: block;
+        width: 100%;
+        height: auto;
+        background: #050507;
+      }
+
+      .footer {
+        min-height: 72px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        letter-spacing: 0.07em;
+        text-transform: none;
+      }
+
+      .footer span:last-child {
+        color: #e6a8c1;
+      }
+
+      @media (max-width: 600px) {
+        .topbar,
+        .footer {
+          width: calc(100% - 40px);
+        }
+
+        .topbar {
+          min-height: 72px;
+        }
+
+        .top-note {
+          font-size: 10px;
+        }
+
+        main {
+          padding: 62px 20px;
+        }
+
+        .intro {
+          margin-bottom: 26px;
+        }
+
+        .dedication {
+          font-size: 13px;
+        }
+
+        .video-shell {
+          border-radius: 8px;
+        }
+
+        .footer {
+          min-height: 64px;
+          font-size: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Miss Cute home">MISS CUTE</a>
+        <span class="top-note">A music video</span>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <p class="eyebrow">From Friend</p>
+          <h1 id="page-title">Miss Cute</h1>
+          <p class="dedication"><strong>Yumi B. Ledesma</strong></p>
+        </section>
+
+        <div class="video-shell">
+          <video controls playsinline preload="metadata" aria-label="Miss Cute music video">
+            <source src="miss%20cute.mp4" type="video/mp4">
+            Sorry, your browser doesn't support embedded videos.
+          </video>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>A little moment, on repeat.</span>
+        <span>For Yumi, always.</span>
+      </footer>
+    </div>
+  </body>
+</html>
